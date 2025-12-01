@@ -17,6 +17,7 @@ const Navbar = () => {
       
       <li><NavLink to="/blog">Blog</NavLink></li>
       <li><NavLink to="/about">About</NavLink></li>
+      <li><NavLink to="/coverage">Coverage</NavLink></li>
       </ul>
     </div>
     <a className="btn btn-ghost text-xl">
@@ -29,6 +30,7 @@ const Navbar = () => {
       
       <li><NavLink to="/blog">Blog</NavLink></li>
       <li><NavLink to="/about">About</NavLink></li>
+      <li><NavLink to="/coverage">Coverage</NavLink></li>
     </ul>
   </div>
   <div className="navbar-end">
